@@ -1,0 +1,166 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Malgun Gothic', sans-serif;
+    background-color: #f8f9fa;
+}
+
+h1 {
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+}
+
+
+h2 {
+    font-size: 18px;
+    font-weight: normal;
+    padding: 5px;
+    text-align: left;
+    top: 5%;
+
+}
+
+.counter-area {
+    width: 20vw;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #dac0a8;
+    border-right: 2px solid #1e88e5;
+    z-index: -4;
+}
+
+.counter {
+    position: absolute;
+    width: 65%;
+    height: 55%;
+    top: 6%;
+    left: 15%;
+    background-color: #c39064;
+    z-index: -2;
+}
+.display {
+    position: absolute;
+    width: 65%;
+    height: 25%;
+    top: 62%;
+    left: 15%;
+    background-color: #ddeaed;
+    z-index: -2;
+}
+
+
+
+.sqaretable-area {
+    width: 80vw;
+    height: 25vh;
+    position: absolute;
+    top: 0;
+    left: 20vw;
+    background-color: #c9b490;
+}
+
+
+.sqaretable-area article[class^="table"] {
+    position: absolute;
+    width: 20%;
+    height: 55%;
+    background-color: #c59c62;
+    z-index: 3;
+}
+
+.table1 { top: 27%; left: 8%; }
+.table2 { top: 27%; left: 39%; }
+.table3 { top: 27%; left: 70%; }
+
+h2 {
+    font-size: 18px;
+    font-weight: normal;
+    padding: 5px;
+    text-align: left;
+    top: 5%;
+}
+
+.roundtable-area {
+    width: 80vw;
+    height: 25vh;
+    position: absolute;
+    bottom: 0;
+    left: 20vw;
+    background-color: #c9b490;
+}
+
+.roundtable-area article[class^="table"] {
+    position: absolute;
+    width: 20%;
+    height: 65%;
+    background-color: #bdc5d0;
+    border-radius: 50%;
+    z-index: 3;
+}
+
+.table4 { bottom: 11%; right: 70%; }
+.table5 { bottom: 11%; right: 39%; }
+.table6 { bottom: 11%; right: 8%; }
+
+h2 {
+    font-size: 18px;
+    font-weight: normal;
+    padding: 10px;
+    text-align: left;
+    top: 10%;
+}
+
+article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    color: #333;
+}
+
+.centertable-area {
+    width: 80vw;
+    height: 50vh;
+    position: absolute;
+    top: 25%;
+    left: 20vw;
+    background-color: #9d8866;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: normal;
+    padding: 10px;
+    text-align: left;
+    top: 10%;
+}
+
+.center-table {
+    position: absolute;
+    width: 65%;
+    height: 65%;
+    top: 20%;
+    left: 23%;
+    background-color: #f4f2ef;
+    border: 2px solid #dad1c2;
+    z-index: 2;
+}
+
+
+.plant {
+    position: absolute;
+    width: 10%;
+    height: 65%;
+    top: 20%;
+    left: 11%;
+    background-color: #94b760;
+    border: 2px solid #576f33;
+    z-index: 3;
+}
